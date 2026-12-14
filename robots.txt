@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdirizakhassan70-netizen.github.io/RAJO-DIGITAL-EMPOWERMENT-/sitemap.xml
